@@ -1,7 +1,7 @@
-# homebrew-tap
+# homebrew-search
 
 Official Homebrew tap for [Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search).
 
 ```bash
-brew install priaansh-gupta/tap/beast-search
+brew install priaansh-gupta/search/beast-search
 ```
