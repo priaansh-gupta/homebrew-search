@@ -2,26 +2,26 @@
 class BeastSearch < Formula
   desc "Zero-key, single-binary Rust web search, stealth TLS fetch, crawl, and MCP server"
   homepage "https://github.com/priaansh-gupta/beast-search"
-  version "0.4.9"
+  version "0.4.10"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/priaansh-gupta/beast-search/releases/download/v#{version}/bs-aarch64-apple-darwin.tar.gz"
-      sha256 "b6d18cf42a1c8afb5ceabeeb96dd828252497917751e92aabe140806cf08935f"
+      sha256 "e2d36822126abcc42384af2971c269a4df1f71c53332427f13ba75cb0515e3b7"
     else
       url "https://github.com/priaansh-gupta/beast-search/releases/download/v#{version}/bs-x86_64-apple-darwin.tar.gz"
-      sha256 "1e509dab39a6559e274d932dddb626c72a335ed72dba2a74f386f85236e7759e"
+      sha256 "cc5971123be4c3ab9500ff72ec0aa2f91f0ef81f5bca8ca0448f5eadf4f86368"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/priaansh-gupta/beast-search/releases/download/v#{version}/bs-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4f5fd6f24a4de5b7dce797b6b43e15dfaf1db4838496c8279ce491f0f8197db7"
+      sha256 "e62753cdb6724c2d2800e180ae9001ce15ba900bcea37b5aa20bf4f7fcec67e5"
     else
       url "https://github.com/priaansh-gupta/beast-search/releases/download/v#{version}/bs-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "985ffb852dafe16e624dd770e00c2bd202be8cf8648cf87944d912cb116c6d30"
+      sha256 "af01c1d80d84f282d57b34438cf2a0eee590fa1ba81b6548932ec0cfa8b68974"
     end
   end
 
